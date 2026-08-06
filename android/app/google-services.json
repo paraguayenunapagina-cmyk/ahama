@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "820466176026",
+    "project_id": "ahama-28b9c",
+    "storage_bucket": "ahama-28b9c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:820466176026:android:ecb353b8e05c45f5ccc1a3",
+        "android_client_info": {
+          "package_name": "app.seguro.ahama"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "820466176026-m23pa93kq6l17h0mtmv53hljol3kf9n3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "app.seguro.ahama",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "820466176026-g68crq9s35m9be5nolgva3qbv8oikqbj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZ02Qw9ghjRkphVENTyJHyuArX2X9JgO0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "820466176026-g68crq9s35m9be5nolgva3qbv8oikqbj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "820466176026-ov3msidm53ifi61hud9i4ngbg89je2se.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "app.seguro.ahama"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

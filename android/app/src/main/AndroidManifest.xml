@@ -1,0 +1,48 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.seguro.ahama" xmlns:tools="http://schemas.android.com/tools">
+  <!-- ───── Permisos Generales ───── -->
+  <uses-permission android:name="android.permission.INTERNET"/>
+  <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+  <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+  <!-- Permiso para ubicación en segundo plano -->
+  <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION"/>
+  <!-- Permiso para servicios en primer plano de tipo ubicación (Android 14+) -->
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION"/>
+  <!-- Permiso para notificaciones -->
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+  <uses-permission android:name="android.permission.CAMERA"/>
+  <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+  <!-- Permiso para iniciar servicios en primer plano -->
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+  <!-- Descargas sin notificación (idéntico al otro manifest) -->
+  <uses-permission android:name="android.permission.DOWNLOAD_WITHOUT_NOTIFICATION"/>
+  <application
+    android:label="Seguro Ahama"
+    tools:replace="android:label"
+    android:icon="@mipmap/ic_launcher"
+  >
+    <!-- Meta-data para Google Maps API Key -->
+    <meta-data android:name="com.google.android.geo.API_KEY" android:value="AIzaSyBR_RNPD59SpbBKaeo20zvHESRYlv7u5ek"/>
+    <!-- Servicio que usa el plugin location para rastreo en background -->
+    <service android:name="com.lyokone.location.FlutterLocationService" android:exported="false" android:foregroundServiceType="location"/>
+    <!-- Tu MainActivity -->
+    <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTop" android:theme="@style/LaunchTheme" android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode" android:hardwareAccelerated="true" android:windowSoftInputMode="adjustResize">
+      <!-- Flutter splash screen metadata -->
+      <meta-data android:name="io.flutter.embedding.android.NormalTheme" android:resource="@style/NormalTheme"/>
+      <meta-data android:name="io.flutter.embedding.android.SplashScreenDrawable" android:resource="@drawable/launch_background"/>
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN"/>
+        <category android:name="android.intent.category.LAUNCHER"/>
+      </intent-filter>
+      <!-- Deep linking (misma estructura que el otro manifest) -->
+      <meta-data android:name="flutter_deeplinking_enabled" android:value="true"/>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW"/>
+        <category android:name="android.intent.category.DEFAULT"/>
+        <category android:name="android.intent.category.BROWSABLE"/>
+        <data android:scheme="app.seguro.ahama" android:host="app.seguro.ahama"/>
+      </intent-filter>
+    </activity>
+    <!-- Metadata que usa Flutter tooling -->
+    <meta-data android:name="flutterEmbedding" android:value="2"/>
+  </application>
+</manifest>

@@ -1,0 +1,5 @@
+NSLocationWhenInUseUsageDescription = "Enable location permission to improve your travel experience.";
+NSCameraUsageDescription = "We need permission to access your phone's camera, you could upload your profile picture and personalize your experience in the app";
+NSPhotoLibraryUsageDescription = "In order to upload data, this app requires permission to access the photo library.";
+NSFaceIDUsageDescription = "It is necessary to access biometric verification";
+PermissionGroupNotification = "Enable location access permission to be able to notify about your trips";

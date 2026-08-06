@@ -1,0 +1,4 @@
+NSLocationWhenInUseUsageDescription = "Habilita el permiso de ubicación para poder mejorar la experiencia en tus viajes";
+NSCameraUsageDescription = "Necesitamos permisos para acceder a la camara de tu tel[efono, podr[as subir tu foto de perfil y personalizar tu experiencia en la app";
+NSFaceIDUsageDescription = "es necesario acceder a la verificacion biometrica";
+PermissionGroupNotification = "Habilita el permiso de acceso a la ubicación para poder notificar sobre tus viajes";

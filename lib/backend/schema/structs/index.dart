@@ -1,0 +1,20 @@
+export '/backend/schema/util/schema_util.dart';
+
+export 'tarifa_struct.dart';
+export 'calificacion_struct.dart';
+export 'calificaciones_struct.dart';
+export 'cancelacion_struct.dart';
+export 'categorias_struct.dart';
+export 'chat_struct.dart';
+export 'contactos_emergencia_struct.dart';
+export 'contraofertas_struct.dart';
+export 'cuenta_struct.dart';
+export 'direcciones_struct.dart';
+export 'emergencia_struct.dart';
+export 'imagenes_registros_struct.dart';
+export 'info_registro_struct.dart';
+export 'metodos_struct.dart';
+export 'position_struct.dart';
+export 'tarifas_paqueteria_struct.dart';
+export 'telefono_struct.dart';
+export 'times_struct.dart';

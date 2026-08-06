@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>$(DEVELOPMENT_LANGUAGE)</string>
+    <key>CFBundleDisplayName</key>
+    <string>Seguro Ahama</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>app.seguro.ahama</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>Seguro Ahama</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleLocalizations</key>
+    <array>
+      <string>es</string>
+      <string>en</string>
+    </array>
+    <key>CFBundleShortVersionString</key>
+    <string>$(FLUTTER_BUILD_NAME)</string>
+    <key>CFBundleVersion</key>
+    <string>$(FLUTTER_BUILD_NUMBER)</string>
+    <key>CFBundleSignature</key>
+    <string>????</string>
+    <key>CFBundleURLTypes</key>
+    <array>
+      <dict>
+        <key>CFBundleTypeRole</key>
+        <string>Editor</string>
+        <key>CFBundleURLSchemes</key>
+        <array/>
+      </dict>
+      <dict>
+        <key>CFBundleTypeRole</key>
+        <string>Editor</string>
+        <key>CFBundleURLName</key>
+        <string>testtransporte.com</string>
+        <key>CFBundleURLSchemes</key>
+        <array>
+          <string>testtransporte</string>
+        </array>
+      </dict>
+    </array>
+    <key>FlutterDeepLinkingEnabled</key>
+    <true/>
+    <key>GMSApiKey</key>
+    <string>AIzaSyBR_RNPD59SpbBKaeo20zvHESRYlv7u5ek</string>
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Taxi Isidro Fabela solicita permisos para acceder a los permisos de ubicación en primer plano o cuando la app se esté ejecutando para cumplir con la finalidad principal de la aplicación que es el rastreo y localización del servicio</string>
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>Taxi Isidro Fabela solicita permisos para acceder a los permisos de ubicación en primer plano o cuando la app se esté ejecutando para cumplir con la finalidad principal de la aplicación que es el rastreo y localización del servicio</string>
+    <key>NSLocationAlwaysUsageDescription</key>
+    <string>Taxi Isidro Fabela solicita permisos para acceder a los permisos de ubicación en primer plano o cuando la app se esté ejecutando para cumplir con la finalidad principal de la aplicación que es el rastreo y localización del servicio</string>
+    <key>NSCameraUsageDescription</key>
+    <string>Necesitamos permisos para acceder a la cámara de tu teléfono, podrás subir tu foto de perfil y personalizar tu experiencia en la app</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Para subir archivos, la app necesita acceso a tu biblioteca de fotos</string>
+    <key>NSFaceIDUsageDescription</key>
+    <string>Es necesario acceder a la verificación biométrica</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Nuestra app podría requerir acceso al micrófono para futuras funciones de comunicación o asistencia por voz.</string>
+    <key>NSUserNotificationUsageDescription</key>
+    <string>La app necesita permiso para enviarte notificaciones sobre tu viaje.</string>
+    <key>UIBackgroundModes</key>
+    <array>
+      <string>location</string>
+      <string>fetch</string>
+      <string>remote-notification</string>
+    </array>
+    <key>LSApplicationQueriesSchemes</key>
+    <array>
+      <string>comgooglemaps</string>
+      <string>baidumap</string>
+      <string>iosamap</string>
+      <string>waze</string>
+      <string>yandexmaps</string>
+      <string>yandexnavi</string>
+      <string>citymapper</string>
+      <string>mapswithme</string>
+      <string>osmandmaps</string>
+      <string>dgis</string>
+      <string>qqmap</string>
+      <string>here-location</string>
+    </array>
+    <key>UILaunchStoryboardName</key>
+    <string>LaunchScreen</string>
+    <key>UIMainStoryboardFile</key>
+    <string>Main</string>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+      <string>UIInterfaceOrientationPortrait</string>
+      <string>UIInterfaceOrientationLandscapeLeft</string>
+      <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+      <string>UIInterfaceOrientationPortrait</string>
+      <string>UIInterfaceOrientationPortraitUpsideDown</string>
+      <string>UIInterfaceOrientationLandscapeLeft</string>
+      <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UIViewControllerBasedStatusBarAppearance</key>
+    <false/>
+  </dict>
+</plist>
